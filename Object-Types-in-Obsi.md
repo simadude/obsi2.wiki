@@ -1,10 +1,12 @@
-Here are all of the objects listed in Obsi at the version of 1.4.0:
+Here are all of the objects listed in Obsi at the version of 2.0.0:
 
-* obsi.Image
-* obsi.Palette
-* obsi.Audio
-* obsi.Canvas
-* obsi.Scene
+* [obsi.Image](#obsiimage)
+* [obsi.Palette](#obsipalette)
+* [obsi.Audio](#obsiaudio)
+* [obsi.Canvas](#obsicanvas)
+* [obsi.Scene](#obsiscene)
+* [obsi.File](#obsifile)
+* [obsi.FileInfo](#obsifileInfo)
 
 
 ### obsi.Image
