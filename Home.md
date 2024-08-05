@@ -3,14 +3,14 @@
 This wiki is supposed to help a new developers of Obsi 2 to figure out how this library works without having to read an entire source code. 
 
 Here are all of the Obsi modules:
-* [obsi.audio](obsi.audio.md) - audio module for obsi that includes most of the things you need to manually control the audio stuff.
-* [obsi.graphics](obsi.graphics.md) - a 2D graphics module for drawing things on the screen, manipulating the screen offset and changing the palette. 
-* [obsi.fs](obsi.fs.md) - filesystem module for easily accessing files within the game directory.
-* [obsi.keyboard](obsi.keyboard.md) - keyboard module for checking what keys are down.
-* [obsi.mouse](obsi.mouse.md) - mouse module for checking when the mouse was last time.
-* [obsi.timer](obsi.timer.md) - module for checking the time since the game was launched.
-* [obsi.system](obsi.system.md) - module for quickly checking what host is running the game.
-* [obsi.state](obsi.state.md) - module for managing scenes and the state of the running game.
+* [obsi.audio](obsi.audio) - audio module for obsi that includes most of the things you need to manually control the audio stuff.
+* [obsi.graphics](obsi.graphics) - a 2D graphics module for drawing things on the screen, manipulating the screen offset and changing the palette. 
+* [obsi.fs](obsi.fs) - filesystem module for easily accessing files within the game directory.
+* [obsi.keyboard](obsi.keyboard) - keyboard module for checking what keys are down.
+* [obsi.mouse](obsi.mouse) - mouse module for checking when the mouse was last time.
+* [obsi.timer](obsi.timer) - module for checking the time since the game was launched.
+* [obsi.system](obsi.system) - module for quickly checking what host is running the game.
+* [obsi.state](obsi.state) - module for managing scenes and the state of the running game.
 
 Some of the user-defined functions, all of them are called by obsi internally:
 
