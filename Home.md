@@ -1,6 +1,6 @@
-# Welcome to the Obsi wiki!
+# Welcome to the Obsi 2 wiki!
 
-This wiki is supposed to help a new developers of Obsi to figure out how does the game engine works without having to read the source code itself. 
+This wiki is supposed to help a new developers of Obsi 2 to figure out how this library works without having to read an entire source code. 
 
 Here are all of the Obsi modules:
 * [obsi.audio](obsi.audio.md) - audio module for obsi that includes most of the things you need to manually control the audio stuff.
@@ -25,4 +25,4 @@ Some of the user-defined functions, all of them are called by obsi internally:
 * `obsi.onWindowFlush(window: Window)` - called every frame before drawing the window on the terminal. Passes `Window` object as as first argument.
 * `obsi.onResize(w: number, h: number)` - called when recieved "term_resize" event.
 * `obsi.onEvent(eventData: table)` - called on every event the game engine receives, except for the `terminate` event.
-* `obsi.onQuit()` - called when the game engine receives a `terminate` event from the `os.pullEventRaw`.
+* `obsi.onQuit()` - called when the game engine receives a `terminate` event from the `os.pullEventRaw`, or when the frame finishes after calling `obsi.quit()`.
