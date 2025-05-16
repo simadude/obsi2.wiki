@@ -10,7 +10,9 @@ Here are all of the Obsi modules:
 * [obsi.mouse](obsi.mouse) - mouse module for checking when the mouse was last time.
 * [obsi.timer](obsi.timer) - module for checking the time since the game was launched.
 * [obsi.system](obsi.system) - module for quickly checking what host is running the game.
-* [obsi.state](obsi.state) - module for managing scenes and the state of the running game.
+
+> [!WARNING]
+Deprecated and removed since v2.2.0: [obsi.state](obsi.state) - module for managing scenes and the state of the running game.
 
 Some of the user-defined functions, all of them are called by obsi internally:
 
