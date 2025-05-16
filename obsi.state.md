@@ -1,3 +1,8 @@
+> [!WARNING]
+This module has been deprecated and removed since v2.2.0\
+This documentation page only exists for those who are still on the older version.\
+Please update.
+
 This is a module for Obsi that is used to manage the state of the game and its scenes.
 
 Functions of obsi.state:
